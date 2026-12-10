@@ -41,4 +41,11 @@ per_class_accuracy.png
 gradcam*.png
 
 # External folders (if they get created)
-Assignment/
+Assignment/.venv/
+venv/
+.env
+.idea/
+.vscode/
+.claude/
+.DS_Store
+.directory

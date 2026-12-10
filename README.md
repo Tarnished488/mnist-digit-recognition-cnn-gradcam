@@ -25,7 +25,6 @@ ML_assignment/
 │   └── visualization/        # Visualization
 │       └── plot.py           # Training curves / Confusion matrices / Model comparison / Misclassified samples / Grad-CAM
 ├── results/                  # Auto-generated evaluation results and charts
-├── tests/                    # Unit tests
 ├── main.py                   # One-click entry point (training + evaluation + plotting)
 └── requirements.txt          # Dependencies
 ```
@@ -198,7 +197,7 @@ See detailed results in `results/evaluation_summary.txt` and charts in the `resu
 - [x] Data loading module
 - [x] Preprocessing module
 - [x] Feature engineering
-- [x] Feature extraction tests
+- [ ] Unit tests
 - [x] Exploratory Data Analysis (label distribution / sample grid / correlation heatmap / PCA / t-SNE)
 - [x] Model training (CNN + KNN + Logistic Regression + Random Forest)
 - [x] Visualization & evaluation (training curves / confusion matrices / model comparison / misclassified samples / per-class accuracy)
